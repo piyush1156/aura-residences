@@ -25,8 +25,11 @@ Built by [Piyush Singh](https://github.com/piyush1156).
 ## Project structure
 
 ```
-index.html   — page markup, styles and section structure
-assets/      — JavaScript bundle, images and fonts
+index.html   — page markup and sections
+css/styles.css — all styling
+js/app.js      — interactions, 3D building model, selector logic
+images/        — all photos and renders
+fonts/         — Plus Jakarta Sans
 README.md    — this file
 ```
 
