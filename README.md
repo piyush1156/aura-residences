@@ -20,4 +20,14 @@ High-end, ultra-minimalist luxury real estate website for **Aura Residences** �
 - Phone: +91 90582 27713
 - Email: hello@indiaresidence.com
 
-Built by [Piyush Singh](https://github.com/piyush1156). The site ships as a single self-contained `index.html`.
+Built by [Piyush Singh](https://github.com/piyush1156). 
+
+## Project structure
+
+```
+index.html   — page markup, styles and section structure
+assets/      — JavaScript bundle, images and fonts
+README.md    — this file
+```
+
+Open `index.html` in a browser or deploy the folder to any static host (the live site runs on Vercel).
